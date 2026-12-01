@@ -115,7 +115,7 @@ Full history in [CHANGELOG.md](CHANGELOG.md). What is inside each folder: [secti
 |---|---|
 | PORTABLE_O.md | The core: the interview, the engine, the method, the memory loop, the sharing rules. The one file to read. |
 | MEMORY.md | How to build your own council. |
-| workspaces/ | Professions, packaged. A template and a worked example. |
+| workspaces/ | Professions, packaged. A template, a worked example, and goals-mentor.md, which checks each decision against your own goals and needs. |
 | mcp/ | The server and the guard, with three test suites. |
 | claw/, seal/ | The guard's rulebook, and the public half of the seal. |
 | tapes/ | Carry or hand over your alfa. |
